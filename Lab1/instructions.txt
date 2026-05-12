@@ -1,0 +1,10 @@
+Exp no:
+Exp name :
+Objevtives:
+Theory:
+Software:
+Dataset:
+Code:
+Result: Accuracy, confusion matrix, loss curve, train-validation curve.
+Table- accuracy, recall, f1-score, precision.
+Conclusion:
